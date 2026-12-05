@@ -119,3 +119,9 @@ java_aconfig_library {
     sdk_version: "none",
     system_modules: "core-all-system-modules",
 }
+
+filegroup {
+    name: "icu_ppucd",
+    srcs: ["icu4c/source/data/unidata/ppucd.txt"],
+    visibility: ["//visibility:public"],
+}
